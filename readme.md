@@ -202,3 +202,7 @@ wget <url path to file>
 /var/log так же стоит вынести в отдельный раздел для отказоустойчивости, т.к. он быстро забивается.
 
 source: https://habr.com/ru/articles/120415/
+
+## Conclusions
+
+Виртуализация это очень круто, изоляция процессов это круто и really convenient.
